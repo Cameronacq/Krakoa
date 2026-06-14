@@ -1,6 +1,6 @@
 # Krakoa-Lab
 - This is my first attempt at a homelab. 
-The goal of this lab is to deepen my understanding of networking, systems administration, and cybersecurity. As well as prove my hands-on skills not just certications. 
+The goal of this lab is to deepen my understanding of networking, systems administration, and cybersecurity. As well as prove my hands-on skills, not just certifications. 
 ## Krakoa: 
 - 3 nodes are dedicated to this portion of the lab. 
 - Vlans separating Vms based on tasks and goals of each vlan. 
@@ -10,7 +10,7 @@ The goal of this lab is to deepen my understanding of networking, systems admini
 
 ## Hardware: 
 - 4x Lenovo ThinkCentre M720q Tiny 32gb DDR4, 1 Tb NVMe SSD
-- Raspberry pi 4 8gb, 2tb SansDisk SSD
+- Raspberry pi 4 8gb, 2tb SanDisk SSD
 - TP-Link 8-port managed switch
 - GL.iNet travel router 
 - Cyber power SL950U UPS
@@ -28,10 +28,10 @@ The goal of this lab is to deepen my understanding of networking, systems admini
 - Wiregaurd 
 
 ## Build Progress
-- [ ] Module 1 — Cluster + Network
-- [ ] Module 2 — Agents Online
-- [ ] Module 3 — Watchtower
-- [ ] Module 4 — Gotham + AD
-- [ ] Module 5 — The Fight
-- [ ] Module 6 — Adversarial AI
-- [ ] Module 7 — Harden
+- [] Module 1 — Cluster + Network
+- [] Module 2 — Agents Online
+- [] Module 3 — Watchtower
+- [] Module 4 — Gotham + AD
+- [] Module 5 — The Fight
+- [] Module 6 — Adversarial AI
+- [] Module 7 — Harden
