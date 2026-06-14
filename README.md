@@ -1,26 +1,26 @@
 # Krakoa-Lab
-This is my first attempt at a homelab. 
-The goal of this lab is to deeping my understanding of networking, systems administration, and cybersecurity. 
+- This is my first attempt at a homelab. 
+The goal of this lab is to deepen my understanding of networking, systems administration, and cybersecurity. As well as prove my hands-on skills not just certications. 
 ## Krakoa: 
-3 nodes are dedicated to this portion of the lab. 
-Vlans separating Vms based on tasks and goals of each vlan. 
-Some are AI Agents to do daily tasks. SIEM Logging and Networking skills. 
+- 3 nodes are dedicated to this portion of the lab. 
+- Vlans separating Vms based on tasks and goals of each vlan. 
+- Some are AI Agents to do daily tasks. SIEM Logging and Networking skills. 
 ## Gotham:
-1 node dedicated to become a safe place to learn and experiment for red team and blue team activities. Break it and restart. 
+- 1 node dedicated to become a safe place to learn and experiment for red team and blue team activities. Break it and restart. 
 
 ## Hardware: 
-4x Lenovo ThinkCentre M720q Tiny 32gb DDR4, 1 tb sdd
-Rasberry pi 4 8gb, 2tb ssd
-TP-Link 8-port managed switch
-GL.iNet travel router 
-Cyber power SL950U UPS
-Lenovo Carbon X1 - admin access
+- 4x Lenovo ThinkCentre M720q Tiny 32gb DDR4, 1 Tb NVMe SSD
+- Rasberry pi 4 8gb, 2tb SansDisk SSD
+- TP-Link 8-port managed switch
+- GL.iNet travel router 
+- Cyber power SL950U UPS
+- Lenovo Carbon X1 - admin access
 
 ## Software:
-Proxmox VE
-OPNsense
-Openclaw
-Ollama
-Tailscale 
-Caddy
-Claude
+- Proxmox VE
+- OPNsense
+- Openclaw
+- Ollama
+- Tailscale 
+- Caddy
+- Claude
