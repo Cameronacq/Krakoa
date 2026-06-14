@@ -28,10 +28,10 @@ The goal of this lab is to deepen my understanding of networking, systems admini
 - Wiregaurd 
 
 ## Build Progress
-- [] Module 1 — Cluster + Network
-- [] Module 2 — Agents Online
-- [] Module 3 — Watchtower
-- [] Module 4 — Gotham + AD
-- [] Module 5 — The Fight
-- [] Module 6 — Adversarial AI
-- [] Module 7 — Harden
+- Module 1 — Cluster + Network
+- Module 2 — Agents Online
+- Module 3 — Watchtower
+- Module 4 — Gotham + AD
+- Module 5 — The Fight
+- Module 6 — Adversarial AI
+- Module 7 — Harden
