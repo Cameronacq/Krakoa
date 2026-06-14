@@ -1,7 +1,7 @@
 # Network Design
 
 ## Physical Hardware
-| Device | Role |
+| Device | Role | 
 |--------|------|
 | Node 1 | Core services + Carmichael |
 | Node 2 | Associate agents + Ollama |
