@@ -1,6 +1,6 @@
 # Network Design
 
-## Physical Hardware
+## Physical Hardware 
 | Device | Role |
 |--------|------|
 | Node 1 | Core services + Carmichael |
