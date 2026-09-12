@@ -11,10 +11,12 @@ The goal of this lab is to deepen my understanding of networking, systems admini
 ## Hardware: 
 - 4x Lenovo ThinkCentre M720q Tiny 32gb DDR4, 1 Tb NVMe SSD
 - Raspberry pi 4 8gb, 2tb SanDisk SSD
-- TP-Link 8-port managed switch
+- Netgear GS308EP 8-port managed switch (PoE, Advanced 802.1Q)
 - GL.iNet travel router 
 - Cyber power SL950U UPS
 - Lenovo Carbon X1 - admin access
+
+> Planned upgrade: consolidating onto a single Minisforum MS-S1 Max (128GB) — see [Overview](docs/Overview.md#hardware-research--why-ms-s1-max) for the hardware research.
 
 ## Software:
 - Proxmox VE
@@ -41,5 +43,4 @@ The goal of this lab is to deepen my understanding of networking, systems admini
 - [Network Topology](docs/networkTopology.md)
 - [VLAN IDs](docs/VlanIDs.md) / [VLAN Basics](docs/vlanbasic.md)
 - [Build Logs](docs/Build_Logs.md) — day-by-day build journal
-- [Network Logical Design (earlier draft)](docs/network-logical-topology.md)
 - [Krakoa_Labs_Status.pdf](Krakoa_Labs_Status.pdf) — status snapshot
