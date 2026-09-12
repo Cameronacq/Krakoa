@@ -41,4 +41,5 @@ The goal of this lab is to deepen my understanding of networking, systems admini
 - [Network Topology](docs/networkTopology.md)
 - [VLAN IDs](docs/VlanIDs.md) / [VLAN Basics](docs/vlanbasic.md)
 - [Build Logs](docs/Build_Logs.md) — day-by-day build journal
+- [Network Logical Design (earlier draft)](docs/network-logical-topology.md)
 - [Krakoa_Labs_Status.pdf](Krakoa_Labs_Status.pdf) — status snapshot
