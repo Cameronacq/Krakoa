@@ -78,8 +78,7 @@ handled by the GL.iNet, not OPNsense.
 ## Verification (Module 1)
  
 - All four nodes ping the Assistants gateway 10.10.10.1.
-- Cross-node same-VLAN ping confirmed: PVE3 VM (10.10.10.104) ↔ PVE2 VM
-  (10.10.10.160) on VLAN 10.
-- Test VM on PVE4 pulled DHCP lease 10.10.10.170 from OPNsense on PVE1 —
+- Cross-node same-VLAN ping confirmed: PVE3 VM ↔ PVE2 VM on VLAN 10.
+- Test VM on PVE4 pulled a DHCP lease from OPNsense on PVE1 —
   proving tagged traffic crosses nodes end to end.
 - Zone isolation proven: Gotham cannot reach Assistants.

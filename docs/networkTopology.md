@@ -23,7 +23,7 @@ all lab zones ride tagged VLANs on top of the same cabling.
             ┌────────────────────────────────────┐
             │   NETGEAR GS308EP (managed switch) │
             │   Advanced 802.1Q VLAN mode        │
-            │   192.168.8.247 (fixed)            │
+            │   192.168.8.x (fixed)              │
             └────────────────────────────────────┘
               │P2     │P3      │P4      │P5
               │       │        │        │
@@ -101,9 +101,9 @@ setting its NIC to `bridge=vmbr0, tag=<vlan>`.
 
 | Device       | Tailscale IP     | Role                          |
 |--------------|-------------------|-------------------------------|
-| opnsense     | 100.104.43.106    | Subnet router (advertises routes) |
-| cam-phone    | 100.105.40.127    | Client                        |
-| cameron-thinkpad-xl | 100.96.246.66 | Client                     |
+| opnsense     | 100.x.x.x (redacted) | Subnet router (advertises routes) |
+| admin phone  | 100.x.x.x (redacted) | Client                        |
+| admin laptop | 100.x.x.x (redacted) | Client                     |
 
 **Approved subnet routes (on opnsense):**
 - `10.10.0.0/16`  (covers all lab VLANs — Assistants, SOC, Gotham, Mgmt, Inference, Edge)

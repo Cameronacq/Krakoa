@@ -5,7 +5,7 @@ While the Proxmox was installing on the nodes, I terminated all my CAT6 Cables a
 ## Day 2
 I was absoultely wrong about day 1. I had to completly start from scratch. I misconfigured all of my proxmox installs and incorrectly names all of them as well.
 I hit them with a fresh boot and corrected my IP and networking issues and misconfigurations. After that I installed all of the machine and networking devices on a GeekPi mini server
-rack. This allows me to access them and to keep them in a neat organized place. The network misconfiguration was that I did not add my local network IPs 192.168.8.1 during the proxmox boot and I mis-spelled the names of the server.
+rack. This allows me to access them and to keep them in a neat organized place. The network misconfiguration was that I did not add my local network gateway IP during the proxmox boot and I mis-spelled the names of the server.
 This caused issue with trying to Cluster the nodes, so after watching a couple of videos I got all 4 nodes clustered after Day 2.
 ## Day 3-4
 Days 3 and 4 were all about OPNsense and connecting my firewall to node 1. The install was rather simple to do and to get up and running. Then I created my firewall rules and vlans. I then started to work on DHCP and getting all 4 nodes connected to OPNSense. The biggest issue I ran in to was trying to figure out how to get DHCP to work. I needed to add the interfaces to the DHCP and then create proper DHCP ranges. As well as turning off the firewall on the VMs. 
