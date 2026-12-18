@@ -1,4 +1,7 @@
 # Krakoa-Lab
+
+> **This is my home lab** (Proxmox, OPNsense, Wazuh). My FortiGate work is in a separate enterprise lab.
+
 - This is my first attempt at a homelab. 
 The goal of this lab is to deepen my understanding of networking, systems administration, and cybersecurity. As well as prove my hands-on skills, not just certifications. 
 ## Krakoa: 
